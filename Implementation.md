@@ -9,6 +9,7 @@ UIKit，SpriteKit。颜色选择器是第三方库EFColorPicker，用cocoapods�
 ### 核心MVC：
 1. MapViewController: 即显示地图的Controller。一方面，MapViewController的Model即是MetroMap，View则是MetroMapView
 2. MetroMapView：继承自SKView，用于绘制地图和响应用户事件。MetroMapView还嵌套在一个ScrollView中，实现了拖动，放缩的功能。
+
 其他MVC就不再赘述。
 
 ### UI：
