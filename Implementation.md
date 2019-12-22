@@ -1,7 +1,7 @@
 ### 使用到的框架（Frameworks）：
 UIKit，SpriteKit。颜色选择器是第三方库EFColorPicker，用cocoapods导入。
 
-### 数据结构：
+### 数据结构（Model）：
 1. 地图：MetroMap, 主要包含一个MetroLine类型的数组，还实现了添加、删除线路、节点等功能。
 2. 线路：MetroLine, 主要包含一个MetroNode类型的数组。
 3. 站点：MetroNode, 继承自SKShapeNode, 除了包含站点的基本信息外，还包含了站点的绘制方式，包括：Label坐标，站点坐标，颜色等。
@@ -9,10 +9,11 @@ UIKit，SpriteKit。颜色选择器是第三方库EFColorPicker，用cocoapods�
 ### 核心MVC：
 1. MapViewController: 即显示地图的Controller。一方面，MapViewController的Model即是MetroMap，View则是MetroMapView
 2. MetroMapView：继承自SKView，用于绘制地图和响应用户事件。MetroMapView还嵌套在一个ScrollView中，实现了拖动，放缩的功能。
+其他MVC就不再赘述。
 ### 后台：
-Node.js，地图文件使用JSON格式
+1. Node.js，服务器代码在server.js中，用于响应用户请求，主要是上传和下载地图文件。服务器地图保存在server/MetroMap中。
+2. 地图文件使用JSON格式，所有Model都实现了Codable。
 
-To Be Continued...
 
 ### 一些有待修复的小Bug：
 1. 如果输入重复的站点名，会导致程序崩溃。（保存站点前需要进行检查）
