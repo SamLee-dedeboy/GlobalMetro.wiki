@@ -2,8 +2,9 @@
 UIKit，SpriteKit。颜色选择器是第三方库EFColorPicker，用cocoapods导入。
 
 ### 数据结构：
-To Be Continued...
-
+地图：MetroMap, 主要包含一个MetroLine类型的数组
+线路：MetroLine, 主要包含一个MetroNode类型的数组
+站点：MetroNode, 继承自SKShapeNode, 除了包含站点的基本信息外，还包含了站点的绘制方式，包括：Label坐标，站点坐标，颜色等。
 ### 后台：
 Node.js，地图文件使用JSON格式
 
