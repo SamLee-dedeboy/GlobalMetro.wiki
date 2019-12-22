@@ -29,3 +29,4 @@ UIKit，SpriteKit。颜色选择器是第三方库EFColorPicker，用cocoapods�
 5. ScrollView的默认显示窗口在左上角，导致新添加的站点需要拖动或缩放后才能看到（影响用户体验）
 6. 代码的可读性比较差，缺少注释，有很多冗余代码需要清理。
 7. 上述Bug由于时间原因没有修复，该Bug是最严重的Bug
+
