@@ -23,7 +23,7 @@ GlobalMetro是一款基于ios的app，旨在为用户提供全世界的地铁线
 
 点击添加站点按钮，弹出如下的页面：
 
-https://github.com/SamLee-dedeboy/GlobalMetro/blob/master/wikiImage/createNodePage.png
+![](https://github.com/SamLee-dedeboy/GlobalMetro/blob/master/wikiImage/createNodePage.png)
 
 在该页面中可以输入站点名，所属线路，以及其他描述信息。添加站点后，地图上就会自动绘制出相应的站点。站点的名称（Label）和站点本身都是可拖动的，这样用户就可以仿照现实中的线路图进行编辑。如下所示：
 
